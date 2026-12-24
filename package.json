@@ -19,7 +19,7 @@
   ],
   "license": "MIT",
   "dependencies": {
-    "@google-cloud/translate": "^10.4.0",
+    "@google-cloud/translate": "^10.4.2",
     "@slack/bolt": "^5.2.1",
     "dotenv": "^18.0.10"
   }
